@@ -1,0 +1,15 @@
+C:\Users\Administrator\source\repos\day1\demo\obj\Debug\net9.0\demo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\source\repos\day1\demo\obj\Debug\net9.0\demo.AssemblyInfoInputs.cache
+C:\Users\Administrator\source\repos\day1\demo\obj\Debug\net9.0\demo.AssemblyInfo.cs
+C:\Users\Administrator\source\repos\day1\demo\obj\Debug\net9.0\demo.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\day1\demo\obj\Debug\net9.0\demo.sourcelink.json
+C:\Users\Administrator\source\repos\day1\demo\bin\Debug\net9.0\Demo.exe
+C:\Users\Administrator\source\repos\day1\demo\bin\Debug\net9.0\Demo.deps.json
+C:\Users\Administrator\source\repos\day1\demo\bin\Debug\net9.0\Demo.runtimeconfig.json
+C:\Users\Administrator\source\repos\day1\demo\bin\Debug\net9.0\Demo.dll
+C:\Users\Administrator\source\repos\day1\demo\bin\Debug\net9.0\Demo.pdb
+C:\Users\Administrator\source\repos\day1\demo\obj\Debug\net9.0\Demo.dll
+C:\Users\Administrator\source\repos\day1\demo\obj\Debug\net9.0\refint\Demo.dll
+C:\Users\Administrator\source\repos\day1\demo\obj\Debug\net9.0\Demo.pdb
+C:\Users\Administrator\source\repos\day1\demo\obj\Debug\net9.0\Demo.genruntimeconfig.cache
+C:\Users\Administrator\source\repos\day1\demo\obj\Debug\net9.0\ref\Demo.dll
